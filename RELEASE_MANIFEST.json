@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "pc_pointnetvlad_model.pth",
+      "run": "pc_pointnetvlad",
+      "sha256": "1e1abfdc0766744eaee5637d06b2dced779c57137f56bac35a652954bd567c8a",
+      "mb": 4.4
+    }
+  ]
+}
