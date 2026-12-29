@@ -10,7 +10,7 @@ Part of the Physical AI Spider Grid (PAI-SG) of the Statera Working Group. **S l
 
 | item | function (Taxonomy) | learning paradigm | evidence_level | S verdict (seed 777) | value (seed 777) | seeds passed |
 |---|---|---|---|---|---|---|
-| PointNetVLAD | `representation.feature_embedding` | supervised (place identity) | from_scratch, S budget | pass | 0.865 | 1 / 1 |
+| PointNetVLAD | `representation.feature_embedding` | supervised (place identity) | from_scratch, S budget | pass | 0.865 | 5 / 5 |
 
 ## Method
 
@@ -29,6 +29,12 @@ Value: recall@1.
 | seed | run | value | reference | minimum | loss first 10 % -> last 10 % | S verdict |
 |---|---|---|---|---|---|---|
 | 777 | `pc_pointnetvlad` | 0.865 | 0.725 | 0.775 | 0.968 -> 0.098 | pass |
+| 778 | `pc_pointnetvlad_s778` | 0.873 | 0.725 | 0.775 | 0.818 -> 0.093 | pass |
+| 779 | `pc_pointnetvlad_s779` | 0.890 | 0.725 | 0.775 | 0.804 -> 0.098 | pass |
+| 780 | `pc_pointnetvlad_s780` | 0.887 | 0.725 | 0.775 | 0.941 -> 0.094 | pass |
+| 781 | `pc_pointnetvlad_s781` | 0.887 | 0.725 | 0.775 | 0.798 -> 0.104 | pass |
+
+All 5 finished seeds: mean 0.880, range 0.865 - 0.890 (failed runs included).
 
 ![training loss](curve.png)
 

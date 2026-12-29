@@ -1,0 +1,32 @@
+{
+  "model": "pc_pointnetvlad_s780",
+  "group": "PLACE",
+  "stage": "S-train",
+  "metric": "recall_at_1",
+  "value": 0.8866667151451111,
+  "baseline": 0.7250000238418579,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.775
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-30 03:09:52",
+  "extra": {
+    "database": 600,
+    "data": "KITTI Object, synthetic revisit",
+    "seed": 780,
+    "params": 1103312,
+    "light_reimplementation": true,
+    "recall5": 0.9833333492279053,
+    "simple_reference_recall1": 0.7250000238418579,
+    "train_min": 1.6,
+    "peak_vram_gb": 0.56,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 0.9408392240405082,
+  "last10_loss": 0.0940899703912437,
+  "steps": 5000,
+  "gpu_h": 0.027,
+  "end": "2026-12-30 03:11:30"
+}
